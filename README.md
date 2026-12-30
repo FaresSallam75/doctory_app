@@ -87,7 +87,8 @@ It began as an older project of mine. I later reworked its security, booking log
 - Read ratings and comments in **My ratings**.
 
 ### 🛠️ Admin (web panel)
-- Review licence documents, then accept a doctor or ask for a new document.
+- Get an email when a new licence is waiting, then accept the doctor or ask for a new document.
+- Suspend a doctor, or reopen the account for review.
 - View appointments and payments, confirm cash, and decide refund requests.
 
 ### ⚙️ App
@@ -291,7 +292,7 @@ Screenshots and descriptions in this repository may not be reused without permis
 
 - **المريض:** يبحث عن طبيب حسب التخصص، ويحجز من المواعيد المتاحة فعلًا، ويتواصل بالمحادثة أو المكالمات، ويدفع نقدًا، ثم يقيّم الزيارة.
 - **الطبيب:** يرسل ترخيصه الطبي للمراجعة، ويحدد سعره ومواعيده وإجازاته، ويؤكد المواعيد واستلام النقد، ويرى تقييماته.
-- **المدير:** يراجع التراخيص والمدفوعات وطلبات الاسترداد من لوحة ويب.
+- **المدير:**  يصله بريد عند كل ترخيص جديد، ويراجع التراخيص والمدفوعات وطلبات الاسترداد من لوحة ويب.
 
 ### كيفية الاستخدام
 
