@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="Doctory logo" width="220" />
+<img src="docs/images/logo.png" alt="logo" width="220" />
 
 # Doctory · دكتوري
 
@@ -39,7 +39,7 @@ A Flutter app for patients and doctors, with a PHP/MySQL API and an admin web pa
 
 ## Engineering Highlights
 
-Doctory began as an older project of mine. I reworked its security, booking, and database. These were the main problems:
+Doctory began in 2025 as a client project for Palcode. In December 2026 I reworked its security, booking, and database. These were the main problems:
 
 | Problem | Solution |
 |---|---|
@@ -111,7 +111,8 @@ Open an [issue](../../issues) for a problem or suggestion, or reach me through m
 
 <div dir="rtl">
 
-**دكتوري** تطبيق لحجز مواعيد الأطباء والتواصل معهم، مبني بـ Flutter مع سيرفر PHP وقاعدة بيانات MySQL ولوحة إدارة. بدأ كمشروع قديم، ثم أعدت بناء الأمان والحجز وقاعدة البيانات فيه.
+**دكتوري** تطبيق لحجز مواعيد الأطباء والتواصل معهم، مبني بـ Flutter مع سيرفر PHP وقاعدة بيانات MySQL ولوحة إدارة. بدأ عام 2025 كمشروع للعميل Palcode، ثم أعدت بناء الأمان والحجز وقاعدة البيانات فيه في ديسمبر 2026.
+
 
 **للمريض**
 1. أنشئ حسابًا ووافق على سياسة الخصوصية.
